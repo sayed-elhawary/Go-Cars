@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #F3F4F6;
+}
+
+.card {
+  @apply bg-white shadow-lg rounded-lg p-4 hover:shadow-xl transition-shadow duration-300;
+}
+
+.button {
+  @apply bg-primary text-white px-4 py-2 rounded hover:bg-secondary transition-colors duration-200;
+}
+
+.floating-buttons {
+  display: flex !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  z-index: 9999 !important;
+}
+
+.floating-buttons a {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.facebook-icon {
+  display: flex !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.facebook-icon img {
+  width: 24px !important;
+  height: 24px !important;
+  display: block !important;
+}
